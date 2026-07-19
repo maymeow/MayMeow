@@ -40,3 +40,5 @@
 * 💬 Ask me about: PHP, Html, Css, MS365, Linux
 * 📫 How to reach me: [Mastodon](https://social.lol/@may), [Letterbird](https://letterbird.co/may)
 * 🐦‍⬛ Hogwarts House: Ravenclaw, however I like Gryffindor
+
+![](https://moe.maymeow.dev/@:f3b69fba281544c8e4e1?name=%3Af3b69fba281544c8e4e1&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
